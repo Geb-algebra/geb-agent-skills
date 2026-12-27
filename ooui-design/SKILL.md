@@ -1,6 +1,6 @@
 ---
 name: ooui-design
-description: Use when modeling user-facing objects and/or designing object-oriented screens from product ideas, requirements, research, or known user tasks before implementation.
+description: Use when designing object-oriented screens from product ideas, requirements, research, or known user tasks and when implementing screens using these design docs.
 ---
 
 # OOUI Design
@@ -43,8 +43,6 @@ Object-oriented user interfaces の設計原則に従い、UIを設計する。
 - AIが妥当だと推測しただけのタスクは、承認されるまで一覧に含まれていない。
 - ユーザーが却下したタスクは一覧に含まれていない。
 - タスク一覧は、後続する3成果物が対象とする範囲と一致している。
-
-## タスクが確立していない場合
 
 入力にタスクがない場合、または想定されるアプリの目的に対してタスクが明らかに不足している場合は、3つのUI設計成果物がまだ作られておらず、次の内容がユーザーへ提示されている状態を中間成果とする。
 
@@ -105,3 +103,8 @@ Object-oriented user interfaces の設計原則に従い、UIを設計する。
 - タスク一覧の全タスクが、後続する3成果物の対応関係から個別に充足していると判定できる。
 - 入力から確定できない内容は仮定または未確定事項として識別され、入力事実と混同されていない。
 - タスク一覧にないユーザー行動は、3つのUI設計成果物へ追加されていない。
+
+## 実装時の注意点
+
+- 表示する画面要素/しない画面要素と、それらの間の相対的な位置関係は、画面レイアウトのHTMLモックと一致させる。 モックにない要素を表示しない。モックにある要素を削らない。相対的な位置関係を大きくずらさない (pixel perfectに合わせる必要はないが、人間が一目見て違う構造に見えるレベルはNG)。
+- 各画面要素の色・形・ピクセル単位での絶対位置は、モックを参考にせず、最も使いやすいようにあなたが考えて実装する。モックは構造の参考であり見た目の完璧な設計書ではない。 ただし、実装を考える際は、上記「画面レイアウトの不変条件」を破らないようにする。
