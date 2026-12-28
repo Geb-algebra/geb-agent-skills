@@ -1,6 +1,6 @@
 ---
 name: ui-components
-description: Implement React components in maintainable, effortless and consistent way. Use when you implement React components for your application.
+description: Implement React components in maintainable, effortless and consistent way. Use when you implement your application with React.
 ---
 
 # UI Components

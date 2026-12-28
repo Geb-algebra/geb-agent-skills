@@ -1,6 +1,6 @@
 ---
 name: ooui-design
-description: Use when designing object-oriented screens from product ideas, requirements, research, or known user tasks and when implementing screens using these design docs.
+description: Use when designing or implementing object-oriented screens from product ideas, requirements, research, or known user tasks.
 ---
 
 # OOUI Design
@@ -106,5 +106,4 @@ Object-oriented user interfaces の設計原則に従い、UIを設計する。
 
 ## 実装時の注意点
 
-- 表示する画面要素/しない画面要素と、それらの間の相対的な位置関係は、画面レイアウトのHTMLモックと一致させる。 モックにない要素を表示しない。モックにある要素を削らない。相対的な位置関係を大きくずらさない (pixel perfectに合わせる必要はないが、人間が一目見て違う構造に見えるレベルはNG)。
-- 各画面要素の色・形・ピクセル単位での絶対位置は、モックを参考にせず、最も使いやすいようにあなたが考えて実装する。モックは構造の参考であり見た目の完璧な設計書ではない。 ただし、実装を考える際は、上記「画面レイアウトの不変条件」を破らないようにする。
+モックは構造の参考にあり、見た目の完璧な設計書ではない。 実装時のあなたの責務は、モックの完全再現ではなく、モックの構造をプロダクトレベルの使いやすさ、分かりやすさ、美しさに昇華させることである。ただし、実装を考える際は、上記「画面レイアウトの不変条件」を破らないようにする。

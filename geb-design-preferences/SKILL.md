@@ -1,6 +1,6 @@
 ---
 name: geb-design-preferences
-description: Use when creating visual design for things like user interfaces of web application, HTML, presentation slides.
+description: Use when creating visual design for user interfaces of web application, HTML, presentation slides.
 ---
 
 # Design Preferences
